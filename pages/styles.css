@@ -156,3 +156,6 @@ summary { padding: 18px 0; font-size: 1.15rem; font-weight: 700; cursor: pointer
   dl, .cards { grid-template-columns: minmax(0, 1fr); }
   .online .shots { padding: 0; } .shots .cell { position: relative; bottom: auto; width: 64%; margin: -36px auto 0; } 
 }
+@media (max-width: 374px) {
+  .top { gap: 8px; } .top nav { gap: 0; padding: 3px; } .top nav a { padding: 11px 6px; font-size: .8rem; }
+}
