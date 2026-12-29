@@ -47,6 +47,8 @@ for s in SPRACHEN:
     seite = re.sub(r'href="(\w\w/)"', r'href="../\1"', seite).replace(f'lang="{s}" hreflang="{s}">', f'lang="{s}" hreflang="{s}" aria-current="page">')
     seite = seite.replace('>DE</summary>', f'>{s.upper()}</summary>')
     seite = seite.replace('15.05.2027', DATUM[s])
+    # PTM Online startet sonst auf Deutsch
+    seite = re.sub(r'href="(https://ptmonline\.org/[a-z]*)"', rf'href="\1?lang={s}"', seite)
     ziel = PAGES / s / 'index.html'; ziel.parent.mkdir(exist_ok=True)
     ziel.write_text(seite.replace('<!doctype html>\n', '<!doctype html>\n<!-- Erzeugt aus ../index.html mit uebersetzungen/erzeugen.py, nicht von Hand ändern -->\n', 1))
     print(ziel.relative_to(PAGES.parent))
