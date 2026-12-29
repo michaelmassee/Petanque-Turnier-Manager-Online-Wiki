@@ -9,7 +9,7 @@
   const kies = $('#kies'), tones = ['#fbe6bf', '#a57d50', '#d2ab75', '#8d6a45', '#f0d3a0'];
   for (let i = 0; i < 420; i++) { const d = rnd() ** .7, r = 1 + d * 5; el('ellipse', { cx: rnd() * 1600 | 0, cy: 640 + d * 256 | 0, rx: r.toFixed(1), ry: (r * .55).toFixed(1), fill: tones[i % 5] }, kies); }
 
-  // Wurf: Flugbahn, kleiner Sprung, Ausrollen bis ans Schweinchen
+  // Wurf: Flugbahn, kleiner Sprung, Ausrollen bis kurz vors Schweinchen, das liegen bleibt
   const ziel = { x: 1140, y: 790 }, dauer = 2100, auf = .46, hops = .62;
   const bahn = (t) => {
     if (t < auf) { const u = t / auf; return { x: -120 + 960 * u, y: 380 + (ziel.y - 380) * u - 1080 * u * (1 - u), h: 1 - u }; }
@@ -17,7 +17,7 @@
     if (t < hops) { const v = (t - auf) / (hops - auf); return { x, y: ziel.y - 150 * v * (1 - v), h: 0 }; }
     return { x, y: ziel.y, h: 0 };
   };
-  const wurf = $('#wurf'), dreh = $('#dreh'), schatten = $('#wurfschatten'), sau = $('#sau'), staub = $('#staub'), nochmal = $('#nochmal');
+  const wurf = $('#wurf'), dreh = $('#dreh'), schatten = $('#wurfschatten'), staub = $('#staub'), nochmal = $('#nochmal');
   const wolke = (x, n) => { for (let i = 0; i < n; i++) {
     const c = el('circle', { cx: x + (rnd() - .5) * 70, cy: 852, r: 4 + rnd() * 13 }, staub), dx = (rnd() - .35) * 210, dy = -20 - rnd() * 120;
     c.animate([{ opacity: .95, transform: 'none' }, { opacity: 0, transform: `translate(${dx}px,${dy}px)` }], { duration: 600 + rnd() * 700, easing: 'cubic-bezier(.1,.7,.4,1)' }).onfinish = () => c.remove();
@@ -35,7 +35,7 @@
       if (t >= auf && !eins) { eins = true; wolke(840, 26); }
       if (t >= hops && !zwei) { zwei = true; wolke(1010, 9); }
       if (t < 1) return requestAnimationFrame(bild);
-      sau.animate([{ transform: 'none' }, { transform: 'translate(9px,0)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' }); laeuft = false;
+      laeuft = false;
     };
     requestAnimationFrame(bild);
   };
