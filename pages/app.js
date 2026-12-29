@@ -6,7 +6,7 @@
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
   // Kies: vorn größer und dichter
-  const kies = $('#kies'), tones = ['#fbe6bf', '#a57d50', '#d2ab75', '#8d6a45', '#f0d3a0'];
+  const kies = $('#kies'), tones = ['#fbe6bf', '#b18b5e', '#d2ab75', '#ad875b', '#f0d3a0'];
   for (let i = 0; i < 420; i++) { const d = rnd() ** .7, r = 1 + d * 5; el('ellipse', { cx: rnd() * 1600 | 0, cy: 640 + d * 256 | 0, rx: r.toFixed(1), ry: (r * .55).toFixed(1), fill: tones[i % 5] }, kies); }
 
   // Wurf: Flugbahn, kleiner Sprung, Ausrollen bis kurz vors Schweinchen, das liegen bleibt
