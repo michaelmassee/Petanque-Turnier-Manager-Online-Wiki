@@ -1,0 +1,250 @@
+<!doctype html>
+<!-- Erzeugt aus ../index.html mit uebersetzungen/erzeugen.py, nicht von Hand ändern -->
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Pétanque Turnier Manager</title>
+    <meta name="description" content="Gestione gratuita di tornei di pétanque: PTM Online per annuncio, iscrizioni e diretta, PTM Desktop per sorteggio e classifica sul campo, anche senza internet.">
+    <meta name="theme-color" content="#f7b267">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pétanque Turnier Manager">
+    <meta property="og:description" content="Dall’annuncio alla premiazione: PTM Online e PTM Desktop, entrambi gratuiti.">
+    <meta property="og:image" content="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/assets/petanque-boule-hero.jpg">
+    <link rel="canonical" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/it/">
+    <link rel="alternate" hreflang="x-default" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/">
+    <link rel="alternate" hreflang="de" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/">
+    <link rel="alternate" hreflang="en" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/en/">
+    <link rel="alternate" hreflang="fr" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/fr/">
+    <link rel="alternate" hreflang="es" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/es/">
+    <link rel="alternate" hreflang="it" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/it/">
+    <link rel="alternate" hreflang="nl" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/nl/">
+    <link rel="icon" href="../assets/logo.png">
+    <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#inhalt">Vai al contenuto</a>
+
+    <header class="hero" id="start">
+      <div class="top">
+        <a class="brand" href="#start"><img src="../assets/logo.png" width="66" height="64" alt="Pétanque Turnier Manager"></a>
+        <nav aria-label="Navigazione della pagina">
+          <a href="#ablauf">Come funziona</a>
+          <a href="#online">Online</a>
+          <a href="#desktop">Desktop</a>
+          <a href="#systeme">Sistemi</a>
+          <a href="#fragen">Domande</a>
+        </nav>
+        <details class="lang"><summary aria-label="IT, scegli la lingua">IT</summary>
+          <ul>
+            <li><a href="../" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+            <li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="../es/" lang="es" hreflang="es">Español</a></li>
+            <li><a href="../it/" lang="it" hreflang="it" aria-current="page">Italiano</a></li>
+            <li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+          </ul>
+        </details>
+      </div>
+
+      <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Una boccia da pétanque vola sul campo e rotola fino al boccino">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7b267"/><stop offset="1" stop-color="#ffe6bd"/></linearGradient>
+          <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#e6c796"/><stop offset="1" stop-color="#c79c66"/></linearGradient>
+          <radialGradient id="glow"><stop stop-color="#fffbe8"/><stop offset=".25" stop-color="#fff1c4" stop-opacity=".9"/><stop offset="1" stop-color="#ffe2a8" stop-opacity="0"/></radialGradient>
+          <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f4f7fb"/><stop offset=".42" stop-color="#9eabbd"/><stop offset=".56" stop-color="#5a6579"/><stop offset=".6" stop-color="#8b7358"/><stop offset="1" stop-color="#d8b583"/></linearGradient>
+          <radialGradient id="shade" cx=".34" cy=".3" r=".78"><stop stop-color="#fff" stop-opacity=".75"/><stop offset=".22" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#1b2342" stop-opacity=".12"/><stop offset="1" stop-color="#1b2342" stop-opacity=".62"/></radialGradient>
+          <radialGradient id="wood" cx=".35" cy=".3" r=".8"><stop stop-color="#ffd98a"/><stop offset=".6" stop-color="#ef8f34"/><stop offset="1" stop-color="#a94f16"/></radialGradient>
+          <g id="kugel"><circle r="70" fill="url(#steel)"/></g>
+          <g id="rillen" fill="none" stroke="#2b3550" stroke-opacity=".62" stroke-width="2.6"><path d="M-69-10Q0 24 69-10M-70 2Q0 38 70 2M-14-68Q24 0-14 68M-2-70Q38 0-2 70"/></g>
+          <circle id="licht" r="70" fill="url(#shade)"/>
+        </defs>
+        <rect width="1600" height="620" fill="url(#sky)"/>
+        <circle cx="1230" cy="392" r="330" fill="url(#glow)"/><circle cx="1230" cy="392" r="46" fill="#fffdf0"/>
+        <path d="M0 470Q220 380 430 440T860 410T1240 440T1600 390V640H0Z" fill="#e9b98d"/>
+        <path d="M0 530Q260 440 520 505T1010 480T1600 500V640H0Z" fill="#b98c7c"/>
+        <g fill="#6d5f6d"><path d="M930 566v-54l26-18 26 18v54zM986 566v-38h52v38zM1040 566v-66l18-26 18 26v66zM1078 566v-30h44v30z"/></g>
+        <g fill="#4f5a4a"><path d="M890 575c-13-40-9-84 0-116 9 32 13 76 0 116zM1150 578c-15-46-11-98 0-134 11 36 15 88 0 134zM1186 578c-11-34-8-70 0-98 8 28 11 64 0 98zM700 580c-12-36-9-76 0-104 9 28 12 68 0 104z"/><path d="M0 560q90-46 190-16t190-6 200 20 210 4 220 6 250-6 340 6v60H0z"/></g>
+        <path d="M0 590H1600V640H0Z" fill="#a88768"/><path d="M0 590H1600V600H0Z" fill="#ffe0ad"/>
+        <path d="M0 628H1600V900H0Z" fill="url(#ground)"/>
+        <g id="kies"></g>
+        <path d="M0 628H1600V650Q800 676 0 650Z" fill="#8f6b4c" opacity=".32"/>
+        <g class="baum"><path d="M1512 640c-8-160-26-270-92-420l-30-160h64c20 120 60 190 86 290 4-90 20-170 60-240v530z" fill="#5b4338"/><path d="M1532 640c-4-150-16-240-62-350l16-6c52 110 72 210 78 356z" fill="#8a6547"/>
+          <path d="M1600 0H1060c-24 40 10 74 52 70 0 44 60 60 92 34 14 44 82 52 106 16 20 48 96 52 118 8 16 60 78 66 100 28 14 34 46 42 72 32z" fill="#55703f"/><path d="M1600 0H1200c-6 32 30 54 64 42 10 40 76 44 96 10 22 40 88 38 104 0 20 46 90 50 136 22z" fill="#7f9a4d"/></g>
+        <g transform="translate(1395 742)"><ellipse cx="-62" cy="60" rx="120" ry="17" fill="#6d4a2f" opacity=".42"/><use href="#kugel"/><use href="#rillen" transform="rotate(-24)"/><use href="#licht"/></g>
+        <g transform="translate(905 800)"><ellipse cx="-62" cy="60" rx="120" ry="17" fill="#6d4a2f" opacity=".42"/><use href="#kugel"/><use href="#rillen" transform="rotate(38)"/><use href="#licht"/></g>
+        <g transform="translate(1246 792)"><ellipse cx="-20" cy="20" rx="38" ry="7" fill="#6d4a2f" opacity=".45"/><g id="sau"><circle r="25" fill="url(#wood)"/></g></g>
+        <ellipse id="wurfschatten" cx="1090" cy="850" rx="112" ry="16" fill="#6d4a2f" opacity=".42"/>
+        <g id="staub" fill="#f2dcb4"></g>
+        <g id="wurf" transform="translate(1140 790)"><use href="#kugel"/><g id="dreh"><use href="#rillen" transform="rotate(12)"/></g><use href="#licht"/></g>
+      </svg>
+
+      <div class="copy" id="inhalt">
+        <h1>Dalla prima iscrizione all’ultima boccia.</h1>
+        <p>PTM Online raccoglie le iscrizioni e mostra il torneo in diretta sul telefono. PTM Desktop fa il sorteggio sul campo e calcola la classifica, anche senza internet. Sono entrambi gratuiti.</p>
+        <div class="acts">
+          <a class="btn main" href="https://ptmonline.org/">Inizia gratis online</a>
+          <a class="btn dark" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Scarica Desktop</a>
+        </div>
+        <p class="hint">Per organizzare i tuoi tornei online, un amministratore approva il tuo account una sola volta. Metti in conto un po’ di tempo.</p>
+      </div>
+      <button class="again" id="nochmal" type="button" hidden>Lancia di nuovo</button>
+    </header>
+
+    <main>
+      <section class="band story" id="ablauf">
+        <div class="intro"><h2>Un torneo, due strumenti</h2><p>Se li colleghi, iscrizioni, turni e risultati passano da soli dall’uno all’altro. Ecco un’intera giornata di torneo.</p></div>
+        <div class="track">
+          <div class="stage" data-step="1" aria-hidden="true">
+            <div class="court"></div>
+            <div class="laptop"><div class="screen">
+              <div class="s off" data-s="1 2"><i class="lid"></i></div>
+              <div class="s" data-s="3"><b>Elenco iscritti</b><ul><li>1<span>Die Kugelblitze</span></li><li>2<span>Les Copains</span></li><li>3<span>Rheinleger</span></li><li>4<span>Kiesgold</span></li><li>5<span>Pastis Pur</span></li></ul></div>
+              <div class="s" data-s="4"><b>Turno 1</b><ul><li>Campo 1<span>Kugelblitze – Kiesgold</span></li><li>Campo 2<span>Les Copains – Eisenherz</span></li><li>Campo 3<span>Rheinleger – Pastis Pur</span></li><li>Campo 4<span>Bouletten – Drei Meter</span></li></ul></div>
+              <div class="s" data-s="5"><b>Turno 1</b><ul><li>Campo 1<span>Kugelblitze – Kiesgold</span></li><li class="hit">Campo 2<span>Les Copains – Eisenherz</span><em>13:9</em></li><li>Campo 3<span>Rheinleger – Pastis Pur</span></li><li>Campo 4<span>Bouletten – Drei Meter</span></li></ul></div>
+              <div class="s" data-s="6"><b>Classifica</b><ul><li>1<span>Rheinleger</span><em>+18</em></li><li>2<span>Die Kugelblitze</span><em>+11</em></li><li class="hit">3<span>Les Copains</span><em>+9</em></li><li>4<span>Bouletten</span><em>+4</em></li></ul></div>
+              <div class="s" data-s="7"><b>Classifica finale</b><ul><li class="hit">1<span>Les Copains</span></li><li>2<span>Rheinleger</span></li><li>3<span>Die Kugelblitze</span></li><li>4<span>Kiesgold</span></li></ul></div>
+            </div><div class="base"></div></div>
+            <div class="phone"><div class="screen">
+              <div class="s" data-s="1"><b>Torneo d’estate</b><p>15/05/2027</p><p>Doublette</p><u>Pubblica</u></div>
+              <div class="s" data-s="2"><b>Iscrizione</b><p>Les Copains</p><div class="bar"><i></i></div><p>12 posti su 32</p><u>Iscriviti</u></div>
+              <div class="s" data-s="3"><b>Confermata</b><svg viewBox="0 0 40 40"><path d="M9 21l8 8 15-17" fill="none" stroke="#1a8a4b" stroke-width="5"/></svg><p>Les Copains</p></div>
+              <div class="s" data-s="4"><b>Turno 1</b><p class="big">Campo 2</p><p>contro Eisenherz</p></div>
+              <div class="s" data-s="5"><b>Risultato</b><p class="big">13 : 9</p><u>Segnala</u></div>
+              <div class="s" data-s="6"><b>La mia posizione</b><p class="big">3</p><p>su 16</p></div>
+              <div class="s" data-s="7"><b>Vittoria!</b><div class="podium"><i>2</i><i>1</i><i>3</i></div></div>
+            </div></div>
+            <svg class="flug" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M42 22Q62 -8 82 14" fill="none" stroke="#1b2342" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+            <i class="ball"></i>
+          </div>
+          <ol class="steps">
+            <li data-step="1"><small>Online</small><h3>Annunciare</h3><p>Stabilisci data, luogo, formazione e numero di posti e pubblichi il torneo. Il codice QR lo stampi sul volantino.</p></li>
+            <li data-step="2"><small>Online</small><h3>Aprire le iscrizioni</h3><p>I giocatori si iscrivono dal telefono, se vuoi anche senza account. Quando il torneo è al completo, passano in lista d’attesa.</p></li>
+            <li data-step="3"><small>Online → Desktop</small><h3>Riprendere l’elenco iscritti</h3><p>Le iscrizioni confermate arrivano nell’elenco sul portatile. Quelle fatte sul posto seguono il percorso inverso.</p></li>
+            <li data-step="4"><small>Desktop → Online</small><h3>Sorteggiare</h3><p>Un clic e il turno è pronto. Ogni squadra vede il proprio accoppiamento nella diretta.</p></li>
+            <li data-step="5"><small>Online → Desktop</small><h3>Segnalare il risultato</h3><p>La squadra vincente inserisce il risultato direttamente a bordo campo. Decidi tu se vale subito o se prima lo controlli.</p></li>
+            <li data-step="6"><small>Desktop → Online</small><h3>Mostrare la classifica</h3><p>PTM ricalcola dopo ogni partita: sul telefono, sulla pagina del torneo e sul televisore del club.</p></li>
+            <li data-step="7"><small>Desktop → Online</small><h3>Premiare i vincitori</h3><p>La classifica finale è sulla pagina del torneo. Se vuoi, tutti i partecipanti ricevono un messaggio.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band online" id="online">
+        <div class="two">
+          <div>
+            <h2>PTM Online: tutto quello che succede prima e intorno al gioco</h2>
+            <p class="lead">Funziona nel browser su telefono, tablet e PC. Se vuoi, lo aggiungi alla schermata Home come app, senza passare da uno store.</p>
+            <a class="btn main" href="https://ptmonline.org/">Apri PTM Online</a>
+          </div>
+          <dl id="funktionen">
+            <div><dt>Iscrizione con lista d’attesa</dt><dd>Imposti posti, scadenza e approvazione. La conferma e il link di disdetta arrivano via e-mail.</dd></div>
+            <div><dt>Diretta per ogni squadra</dt><dd>Accoppiamento, posizione e tutte le partite già giocate, con un link personale.</dd></div>
+            <div><dt>Dirigere tornei nel browser</dt><dd>PTM Online sorteggia da solo con sei sistemi. Non ti serve un portatile.</dd></div>
+            <div><dt>Club, campi, compagni</dt><dd>Trova i campi, richiedi corsie al coperto e cerca compagni nella bacheca giocatori.</dd></div>
+          </dl>
+        </div>
+        <div class="shots">
+          <figure class="win"><img src="../assets/online-turniere.webp" width="1600" height="1075" loading="lazy" alt="Elenco dei tornei in PTM Online con data, luogo, formazione e pulsante di iscrizione"></figure>
+          <figure class="cell"><img src="../assets/online-live.webp" width="780" height="1688" loading="lazy" alt="Diretta sul telefono: partita in corso con campo per segnalare il risultato, sotto la propria posizione"></figure>
+        </div>
+      </section>
+
+      <section class="band desk" id="desktop">
+        <div class="two">
+          <div>
+            <h2>PTM Desktop: la direzione del torneo sul portatile</h2>
+            <p class="lead">Un’estensione per LibreOffice Calc. Funziona su Windows, macOS e Linux, è open source (EUPL 1.2) e sul campo non ha bisogno di internet.</p>
+            <a class="btn light" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Scarica Desktop</a>
+          </div>
+          <dl>
+            <div><dt>Dieci sistemi di torneo</dt><dd>Dalla Supermêlée della serata al club fino al Maastrichter con quattro finali.</dd></div>
+            <div><dt>Il tuo foglio, le tue regole</dt><dd>Tutto sta in normali fogli Calc. Aggiungi liberamente formule, loghi e statistiche.</dd></div>
+            <div><dt>Database dei giocatori</dt><dd>Registri i soci una volta sola, poi li aggiungi all’elenco iscritti con una ricerca.</dd></div>
+            <div><dt>Televisore e proiettore</dt><dd>Il server web integrato mostra turno e classifica sulla tua rete Wi-Fi, senza ricaricare la pagina.</dd></div>
+          </dl>
+        </div>
+        <div class="shots tv">
+          <figure class="win"><img src="../assets/desktop-calc.webp" width="1614" height="968" loading="lazy" alt="PTM Desktop in LibreOffice Calc: classifica del sistema svizzero, a destra la barra laterale con i fogli del torneo"></figure>
+          <figure class="tele"><img src="../assets/desktop-tv.webp" width="1600" height="900" loading="lazy" alt="Schermata sul televisore: turno in corso a sinistra, classifica a destra"></figure>
+        </div>
+        <a class="video" href="https://www.youtube.com/watch?v=LqUxUOsfXQQ"><img src="../assets/video.webp" width="320" height="180" loading="lazy" alt=""><span><b>Presentazione in video</b>Apre YouTube (in tedesco)</span></a>
+      </section>
+
+      <section class="band systems" id="systeme">
+        <div class="intro"><h2>Dieci sistemi di torneo, quattro dei quali in movimento</h2><p>Tocca un sistema e guarda come le squadre avanzano nel torneo.</p></div>
+        <div class="player">
+          <div class="tabs" role="tablist" aria-label="Sistema di torneo">
+            <button role="tab" id="t-melee" aria-controls="tafel" data-sys="melee" aria-selected="true">Supermêlée</button>
+            <button role="tab" id="t-swiss" aria-controls="tafel" data-sys="swiss" aria-selected="false" tabindex="-1">Sistema svizzero</button>
+            <button role="tab" id="t-ko" aria-controls="tafel" data-sys="ko" aria-selected="false" tabindex="-1">Eliminazione diretta</button>
+            <button role="tab" id="t-maas" aria-controls="tafel" data-sys="maas" aria-selected="false" tabindex="-1">Maastrichter</button>
+          </div>
+          <div class="board" id="tafel" role="tabpanel" aria-labelledby="t-melee">
+            <svg id="brett" viewBox="0 0 640 400" aria-hidden="true"></svg>
+            <div class="say">
+              <p data-sys="melee"><b>Compagni nuovi a ogni turno.</b> Ognuno si iscrive da solo e le squadre vengono sorteggiate di nuovo prima di ogni turno. La classifica è individuale.</p>
+              <p data-sys="swiss" hidden><b>Pari contro pari.</b> Nessuno viene eliminato. Dopo ogni turno si affrontano squadre con un bilancio simile. In caso di parità decide il Buchholz.</p>
+              <p data-sys="ko" hidden><b>Chi perde è fuori.</b> Le teste di serie si incontrano solo alla fine. Se il numero di squadre non torna, PTM prevede prima un cadrage.</p>
+              <p data-sys="maas" hidden><b>Prima il sistema svizzero, poi quattro finali.</b> Dopo i turni preliminari la classifica divide le squadre in A, B, C e D. Ogni gruppo gioca per il proprio vincitore.</p>
+              <output id="phase"></output>
+              <button class="btn dark" id="pause" type="button">Pausa</button>
+            </div>
+          </div>
+        </div>
+        <ul class="cards">
+          <li><h3>Girone all’italiana</h3><p>Ogni squadra incontra tutte le altre. Ideale con poche squadre.</p><small>Desktop e Online</small></li>
+          <li><h3>Formule X</h3><p>Tutti giocano lo stesso numero di turni e decide una somma di punti. Comodo quando il tempo è poco.</p><small>Desktop e Online</small></li>
+          <li><h3>Poule A/B</h3><p>Gironi per iniziare, poi torneo A e consolante.</p><small>Desktop</small></li>
+          <li><h3>Eliminazione a cascata</h3><p>Chi perde continua un livello più in basso. Da 16 squadre.</p><small>Desktop</small></li>
+          <li><h3>Campionato</h3><p>Calendario fisso per campionati di club e regionali.</p><small>Desktop</small></li>
+          <li><h3>Trip-Tête</h3><p>Squadre di tre giocano terna, coppia e individuale in un unico incontro.</p><small>Desktop</small></li>
+        </ul>
+        <p class="note">I quattro sistemi qui sopra funzionano su Desktop e Online. L’iscrizione online vale per tutti e dieci.</p>
+      </section>
+
+      <section class="band need" id="auswahl">
+        <div class="intro"><h2>Di cosa ho bisogno?</h2><p>Puoi iniziare in piccolo e aggiungere l’altro strumento più avanti.</p></div>
+        <div class="picks">
+          <article><h3>Solo Online</h3><p>Per il torneo del club con uno dei sei sistemi online.</p><ul><li>Nessuna installazione</li><li>Iscrizione e diretta incluse</li><li>Richiede internet sul campo</li></ul><a href="https://ptmonline.org/">Apri PTM Online</a></article>
+          <article class="best"><h3>Tutti e due insieme</h3><p>Per tornei con preiscrizione, molte squadre e pubblico.</p><ul><li>Iscrizione online, direzione dal portatile</li><li>Tutti e dieci i sistemi di torneo</li><li>Turni e classifica in diretta sul telefono</li></ul><a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/PTM-Online">Come collegare i due (in tedesco)</a></article>
+          <article><h3>Solo Desktop</h3><p>Per i campi senza rete e per chi lavora volentieri con i fogli di calcolo.</p><ul><li>Funziona completamente offline</li><li>Tutti e dieci i sistemi di torneo</li><li>Richiede LibreOffice e Java</li></ul><a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation">Guida all’installazione (in tedesco)</a></article>
+        </div>
+      </section>
+
+      <section class="band play" id="spieler">
+        <div class="two">
+          <div><h2>Vuoi soltanto giocare?</h2><p class="lead">Cerca un torneo vicino a te, iscriviti e segui le tue partite sul telefono il giorno del torneo. Non ti servono né download né club.</p><a class="btn main" href="https://ptmonline.org/">Trova un torneo</a></div>
+          <figure class="cell"><img src="../assets/online-suche.webp" width="780" height="1688" loading="lazy" alt="Ricerca tornei di PTM Online sul telefono"></figure>
+        </div>
+      </section>
+
+      <section class="band faq" id="fragen">
+        <h2>Domande frequenti</h2>
+        <div>
+          <details open><summary>Quanto costa?</summary><p>Niente. PTM Desktop è gratuito e open source, PTM Online è gratuito. Non esiste una versione a pagamento.</p></details>
+          <details><summary>Posso creare subito un torneo online?</summary><p>Ti registri gratis e richiedi nel profilo un account affidabile. Poiché chi organizza vede i dati di contatto di altri, un amministratore deve approvarlo. Metti in conto un po’ di tempo. Per giocare non serve.</p></details>
+          <details><summary>I miei giocatori devono registrarsi?</summary><p>No. Per iscriversi a un torneo non serve un account. Il link alla diretta arriva con l’e-mail di conferma.</p></details>
+          <details><summary>Che cosa succede se sul campo manca internet?</summary><p>PTM Desktop continua a funzionare offline: sorteggio, risultati e classifica sono sul tuo portatile. Se dirigi il torneo solo con PTM Online, per le modifiche ti serve una connessione.</p></details>
+          <details><summary>Che cosa richiede PTM Desktop?</summary><p>LibreOffice 25 o successivo, Java 25 o successivo e Windows, Linux o macOS 11 o successivo. Il programma di installazione controlla che cosa manca e apre la pagina di download giusta.</p></details>
+          <details><summary>Quali lingue ci sono?</summary><p>Entrambi sono in tedesco, inglese, francese, spagnolo e olandese. PTM Online è disponibile anche in italiano, PTM Desktop invece no. PTM Online si apre in tedesco; la lingua si cambia in alto nella pagina.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band end">
+      <div class="fin"><h2>Tocca a te.</h2><div class="acts"><a class="btn main" href="https://ptmonline.org/">Inizia gratis online</a><a class="btn light" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Scarica Desktop</a></div></div>
+      <nav aria-label="Altri link">
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/wiki">Guida Online (in tedesco)</a>
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki">Guida Desktop (in tedesco)</a>
+        <a href="https://www.youtube.com/@petanque-turnier-manager2995">YouTube</a>
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager">Codice sorgente di Desktop</a>
+        <a href="https://www.paypal.me/michaelmassee1">Sostieni con PayPal</a>
+        <a href="https://ptmonline.org/impressum">Note legali</a>
+        <a href="https://ptmonline.org/datenschutz">Privacy</a>
+      </nav>
+      <p>Tutti i nomi e i tornei di questa pagina sono esempi. Le schermate mostrano la versione tedesca.</p>
+    </footer>
+    <script src="../app.js"></script>
+  </body>
+</html>

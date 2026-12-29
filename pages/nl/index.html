@@ -1,0 +1,250 @@
+<!doctype html>
+<!-- Erzeugt aus ../index.html mit uebersetzungen/erzeugen.py, nicht von Hand ändern -->
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Pétanque Turnier Manager</title>
+    <meta name="description" content="Gratis toernooibeheer voor petanque en jeu de boules: PTM Online voor aankondiging, aanmelding en liveweergave, PTM Desktop voor loting en ranglijst op de baan, ook zonder internet.">
+    <meta name="theme-color" content="#f7b267">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pétanque Turnier Manager">
+    <meta property="og:description" content="Van aankondiging tot prijsuitreiking: PTM Online en PTM Desktop, allebei gratis.">
+    <meta property="og:image" content="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/assets/petanque-boule-hero.jpg">
+    <link rel="canonical" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/">
+    <link rel="alternate" hreflang="de" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/">
+    <link rel="alternate" hreflang="en" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/en/">
+    <link rel="alternate" hreflang="fr" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/fr/">
+    <link rel="alternate" hreflang="es" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/es/">
+    <link rel="alternate" hreflang="it" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/it/">
+    <link rel="alternate" hreflang="nl" href="https://michaelmassee.github.io/Petanque-Turnier-Manager-Online-Wiki/nl/">
+    <link rel="icon" href="../assets/logo.png">
+    <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#inhalt">Naar de inhoud</a>
+
+    <header class="hero" id="start">
+      <div class="top">
+        <a class="brand" href="#start"><img src="../assets/logo.png" width="66" height="64" alt="Pétanque Turnier Manager"></a>
+        <nav aria-label="Paginanavigatie">
+          <a href="#ablauf">Verloop</a>
+          <a href="#online">Online</a>
+          <a href="#desktop">Desktop</a>
+          <a href="#systeme">Systemen</a>
+          <a href="#fragen">Vragen</a>
+        </nav>
+        <details class="lang"><summary aria-label="NL, taal kiezen">NL</summary>
+          <ul>
+            <li><a href="../" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+            <li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="../es/" lang="es" hreflang="es">Español</a></li>
+            <li><a href="../it/" lang="it" hreflang="it">Italiano</a></li>
+            <li><a href="../nl/" lang="nl" hreflang="nl" aria-current="page">Nederlands</a></li>
+          </ul>
+        </details>
+      </div>
+
+      <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Een petanqueboule vliegt over de baan en rolt tot bij het but">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7b267"/><stop offset="1" stop-color="#ffe6bd"/></linearGradient>
+          <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#e6c796"/><stop offset="1" stop-color="#c79c66"/></linearGradient>
+          <radialGradient id="glow"><stop stop-color="#fffbe8"/><stop offset=".25" stop-color="#fff1c4" stop-opacity=".9"/><stop offset="1" stop-color="#ffe2a8" stop-opacity="0"/></radialGradient>
+          <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f4f7fb"/><stop offset=".42" stop-color="#9eabbd"/><stop offset=".56" stop-color="#5a6579"/><stop offset=".6" stop-color="#8b7358"/><stop offset="1" stop-color="#d8b583"/></linearGradient>
+          <radialGradient id="shade" cx=".34" cy=".3" r=".78"><stop stop-color="#fff" stop-opacity=".75"/><stop offset=".22" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#1b2342" stop-opacity=".12"/><stop offset="1" stop-color="#1b2342" stop-opacity=".62"/></radialGradient>
+          <radialGradient id="wood" cx=".35" cy=".3" r=".8"><stop stop-color="#ffd98a"/><stop offset=".6" stop-color="#ef8f34"/><stop offset="1" stop-color="#a94f16"/></radialGradient>
+          <g id="kugel"><circle r="70" fill="url(#steel)"/></g>
+          <g id="rillen" fill="none" stroke="#2b3550" stroke-opacity=".62" stroke-width="2.6"><path d="M-69-10Q0 24 69-10M-70 2Q0 38 70 2M-14-68Q24 0-14 68M-2-70Q38 0-2 70"/></g>
+          <circle id="licht" r="70" fill="url(#shade)"/>
+        </defs>
+        <rect width="1600" height="620" fill="url(#sky)"/>
+        <circle cx="1230" cy="392" r="330" fill="url(#glow)"/><circle cx="1230" cy="392" r="46" fill="#fffdf0"/>
+        <path d="M0 470Q220 380 430 440T860 410T1240 440T1600 390V640H0Z" fill="#e9b98d"/>
+        <path d="M0 530Q260 440 520 505T1010 480T1600 500V640H0Z" fill="#b98c7c"/>
+        <g fill="#6d5f6d"><path d="M930 566v-54l26-18 26 18v54zM986 566v-38h52v38zM1040 566v-66l18-26 18 26v66zM1078 566v-30h44v30z"/></g>
+        <g fill="#4f5a4a"><path d="M890 575c-13-40-9-84 0-116 9 32 13 76 0 116zM1150 578c-15-46-11-98 0-134 11 36 15 88 0 134zM1186 578c-11-34-8-70 0-98 8 28 11 64 0 98zM700 580c-12-36-9-76 0-104 9 28 12 68 0 104z"/><path d="M0 560q90-46 190-16t190-6 200 20 210 4 220 6 250-6 340 6v60H0z"/></g>
+        <path d="M0 590H1600V640H0Z" fill="#a88768"/><path d="M0 590H1600V600H0Z" fill="#ffe0ad"/>
+        <path d="M0 628H1600V900H0Z" fill="url(#ground)"/>
+        <g id="kies"></g>
+        <path d="M0 628H1600V650Q800 676 0 650Z" fill="#8f6b4c" opacity=".32"/>
+        <g class="baum"><path d="M1512 640c-8-160-26-270-92-420l-30-160h64c20 120 60 190 86 290 4-90 20-170 60-240v530z" fill="#5b4338"/><path d="M1532 640c-4-150-16-240-62-350l16-6c52 110 72 210 78 356z" fill="#8a6547"/>
+          <path d="M1600 0H1060c-24 40 10 74 52 70 0 44 60 60 92 34 14 44 82 52 106 16 20 48 96 52 118 8 16 60 78 66 100 28 14 34 46 42 72 32z" fill="#55703f"/><path d="M1600 0H1200c-6 32 30 54 64 42 10 40 76 44 96 10 22 40 88 38 104 0 20 46 90 50 136 22z" fill="#7f9a4d"/></g>
+        <g transform="translate(1395 742)"><ellipse cx="-62" cy="60" rx="120" ry="17" fill="#6d4a2f" opacity=".42"/><use href="#kugel"/><use href="#rillen" transform="rotate(-24)"/><use href="#licht"/></g>
+        <g transform="translate(905 800)"><ellipse cx="-62" cy="60" rx="120" ry="17" fill="#6d4a2f" opacity=".42"/><use href="#kugel"/><use href="#rillen" transform="rotate(38)"/><use href="#licht"/></g>
+        <g transform="translate(1246 792)"><ellipse cx="-20" cy="20" rx="38" ry="7" fill="#6d4a2f" opacity=".45"/><g id="sau"><circle r="25" fill="url(#wood)"/></g></g>
+        <ellipse id="wurfschatten" cx="1090" cy="850" rx="112" ry="16" fill="#6d4a2f" opacity=".42"/>
+        <g id="staub" fill="#f2dcb4"></g>
+        <g id="wurf" transform="translate(1140 790)"><use href="#kugel"/><g id="dreh"><use href="#rillen" transform="rotate(12)"/></g><use href="#licht"/></g>
+      </svg>
+
+      <div class="copy" id="inhalt">
+        <h1>Van de eerste aanmelding tot de laatste boule.</h1>
+        <p>PTM Online neemt de aanmeldingen aan en toont het toernooi live op de telefoon. PTM Desktop loot op de baan en berekent de ranglijst, ook zonder internet. Allebei gratis.</p>
+        <div class="acts">
+          <a class="btn main" href="https://ptmonline.org/">Gratis online beginnen</a>
+          <a class="btn dark" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Desktop downloaden</a>
+        </div>
+        <p class="hint">Zelf toernooien online organiseren: een beheerder keurt je account eenmalig goed. Houd daarvoor wat tijd aan.</p>
+      </div>
+      <button class="again" id="nochmal" type="button" hidden>Nog een keer gooien</button>
+    </header>
+
+    <main>
+      <section class="band story" id="ablauf">
+        <div class="intro"><h2>Eén toernooi, twee hulpmiddelen</h2><p>Verbind je ze, dan gaan aanmeldingen, rondes en uitslagen vanzelf heen en weer. Dit is een hele toernooidag.</p></div>
+        <div class="track">
+          <div class="stage" data-step="1" aria-hidden="true">
+            <div class="court"></div>
+            <div class="laptop"><div class="screen">
+              <div class="s off" data-s="1 2"><i class="lid"></i></div>
+              <div class="s" data-s="3"><b>Inschrijflijst</b><ul><li>1<span>Die Kugelblitze</span></li><li>2<span>Les Copains</span></li><li>3<span>Rheinleger</span></li><li>4<span>Kiesgold</span></li><li>5<span>Pastis Pur</span></li></ul></div>
+              <div class="s" data-s="4"><b>Ronde 1</b><ul><li>Baan 1<span>Kugelblitze – Kiesgold</span></li><li>Baan 2<span>Les Copains – Eisenherz</span></li><li>Baan 3<span>Rheinleger – Pastis Pur</span></li><li>Baan 4<span>Bouletten – Drei Meter</span></li></ul></div>
+              <div class="s" data-s="5"><b>Ronde 1</b><ul><li>Baan 1<span>Kugelblitze – Kiesgold</span></li><li class="hit">Baan 2<span>Les Copains – Eisenherz</span><em>13:9</em></li><li>Baan 3<span>Rheinleger – Pastis Pur</span></li><li>Baan 4<span>Bouletten – Drei Meter</span></li></ul></div>
+              <div class="s" data-s="6"><b>Ranglijst</b><ul><li>1<span>Rheinleger</span><em>+18</em></li><li>2<span>Die Kugelblitze</span><em>+11</em></li><li class="hit">3<span>Les Copains</span><em>+9</em></li><li>4<span>Bouletten</span><em>+4</em></li></ul></div>
+              <div class="s" data-s="7"><b>Eindrangschikking</b><ul><li class="hit">1<span>Les Copains</span></li><li>2<span>Rheinleger</span></li><li>3<span>Die Kugelblitze</span></li><li>4<span>Kiesgold</span></li></ul></div>
+            </div><div class="base"></div></div>
+            <div class="phone"><div class="screen">
+              <div class="s" data-s="1"><b>Zomertoernooi</b><p>15-05-2027</p><p>Doublette</p><u>Publiceren</u></div>
+              <div class="s" data-s="2"><b>Aanmelding</b><p>Les Copains</p><div class="bar"><i></i></div><p>12/32 plaatsen</p><u>Aanmelden</u></div>
+              <div class="s" data-s="3"><b>Bevestigd</b><svg viewBox="0 0 40 40"><path d="M9 21l8 8 15-17" fill="none" stroke="#1a8a4b" stroke-width="5"/></svg><p>Les Copains</p></div>
+              <div class="s" data-s="4"><b>Ronde 1</b><p class="big">Baan 2</p><p>tegen Eisenherz</p></div>
+              <div class="s" data-s="5"><b>Uitslag</b><p class="big">13 : 9</p><u>Melden</u></div>
+              <div class="s" data-s="6"><b>Mijn plaats</b><p class="big">3</p><p>van 16</p></div>
+              <div class="s" data-s="7"><b>Gewonnen!</b><div class="podium"><i>2</i><i>1</i><i>3</i></div></div>
+            </div></div>
+            <svg class="flug" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M42 22Q62 -8 82 14" fill="none" stroke="#1b2342" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+            <i class="ball"></i>
+          </div>
+          <ol class="steps">
+            <li data-step="1"><small>Online</small><h3>Aankondigen</h3><p>Je bepaalt datum, plaats, formatie en aantal plaatsen en publiceert het toernooi. De QR-code druk je af op de flyer.</p></li>
+            <li data-step="2"><small>Online</small><h3>Laten aanmelden</h3><p>Spelers melden zich aan op hun telefoon, als je wilt ook zonder account. Is het toernooi vol, dan komen ze op de wachtlijst.</p></li>
+            <li data-step="3"><small>Online → Desktop</small><h3>Inschrijflijst overnemen</h3><p>Bevestigde aanmeldingen komen in de inschrijflijst op de laptop. Wie zich pas ter plaatse aanmeldt, gaat de omgekeerde weg.</p></li>
+            <li data-step="4"><small>Desktop → Online</small><h3>Loten</h3><p>Eén klik en de ronde staat. Elk team ziet zijn tegenstander in de liveweergave.</p></li>
+            <li data-step="5"><small>Online → Desktop</small><h3>Uitslag melden</h3><p>Het winnende team voert de uitslag meteen bij de baan in. Jij beslist of die direct geldt of dat je hem eerst controleert.</p></li>
+            <li data-step="6"><small>Desktop → Online</small><h3>Ranglijst tonen</h3><p>Na elke partij rekent PTM opnieuw: op de telefoon, op de toernooipagina en op de tv in het clubhuis.</p></li>
+            <li data-step="7"><small>Desktop → Online</small><h3>Winnaars huldigen</h3><p>De eindrangschikking staat op de toernooipagina. Als je wilt, krijgen alle deelnemers een bericht.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band online" id="online">
+        <div class="two">
+          <div>
+            <h2>PTM Online: alles wat vóór en naast het spel gebeurt</h2>
+            <p class="lead">Werkt in de browser op telefoon, tablet en pc. Wie wil, zet het als app op het startscherm, zonder appstore.</p>
+            <a class="btn main" href="https://ptmonline.org/">PTM Online openen</a>
+          </div>
+          <dl id="funktionen">
+            <div><dt>Aanmelding met wachtlijst</dt><dd>Jij stelt het aantal plaatsen, de deadline en de goedkeuring in. Bevestiging en afmeldlink komen per e-mail.</dd></div>
+            <div><dt>Liveweergave voor elk team</dt><dd>Tegenstander, eigen plaats en alle gespeelde partijen, via een persoonlijke link.</dd></div>
+            <div><dt>Toernooien leiden in de browser</dt><dd>Voor zes toernooisystemen loot PTM Online zelf. Daar heb je geen laptop voor nodig.</dd></div>
+            <div><dt>Verenigingen, banen, medespelers</dt><dd>Vind banen, vraag indoorbanen aan en zoek medespelers via de spelersbeurs.</dd></div>
+          </dl>
+        </div>
+        <div class="shots">
+          <figure class="win"><img src="../assets/online-turniere.webp" width="1600" height="1075" loading="lazy" alt="Toernooilijst in PTM Online met datum, plaats, formatie en aanmeldknop"></figure>
+          <figure class="cell"><img src="../assets/online-live.webp" width="780" height="1688" loading="lazy" alt="Liveweergave op de telefoon: huidige partij met veld om de uitslag te melden, daaronder de eigen plaats"></figure>
+        </div>
+      </section>
+
+      <section class="band desk" id="desktop">
+        <div class="two">
+          <div>
+            <h2>PTM Desktop: de wedstrijdtafel op je laptop</h2>
+            <p class="lead">Een extensie voor LibreOffice Calc. Ze draait op Windows, macOS en Linux, is open source (EUPL 1.2) en heeft op de baan geen internet nodig.</p>
+            <a class="btn light" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Desktop downloaden</a>
+          </div>
+          <dl>
+            <div><dt>Tien toernooisystemen</dt><dd>Van Supermêlée op de clubavond tot Maastrichter met vier finales.</dd></div>
+            <div><dt>Jouw spreadsheet, jouw regels</dt><dd>Alles staat in gewone Calc-bladen. Eigen formules, logo’s en overzichten voeg je gewoon toe.</dd></div>
+            <div><dt>Spelersdatabase</dt><dd>Voer leden één keer in en neem ze daarna met een zoekopdracht over in de inschrijflijst.</dd></div>
+            <div><dt>Tv en beamer</dt><dd>De ingebouwde webserver toont ronde en ranglijst op je eigen wifi, zonder herladen.</dd></div>
+          </dl>
+        </div>
+        <div class="shots tv">
+          <figure class="win"><img src="../assets/desktop-calc.webp" width="1614" height="968" loading="lazy" alt="PTM Desktop in LibreOffice Calc: ranglijst in het Zwitserse systeem, rechts de zijbalk met de toernooibladen"></figure>
+          <figure class="tele"><img src="../assets/desktop-tv.webp" width="1600" height="900" loading="lazy" alt="Weergave op de tv: huidige ronde links, ranglijst rechts"></figure>
+        </div>
+        <a class="video" href="https://www.youtube.com/watch?v=LqUxUOsfXQQ"><img src="../assets/video.webp" width="320" height="180" loading="lazy" alt=""><span><b>Introductie op video</b>Opent YouTube (in het Duits)</span></a>
+      </section>
+
+      <section class="band systems" id="systeme">
+        <div class="intro"><h2>Tien toernooisystemen, waarvan vier in beweging</h2><p>Tik op een systeem en kijk hoe de teams door het toernooi gaan.</p></div>
+        <div class="player">
+          <div class="tabs" role="tablist" aria-label="Toernooisysteem">
+            <button role="tab" id="t-melee" aria-controls="tafel" data-sys="melee" aria-selected="true">Supermêlée</button>
+            <button role="tab" id="t-swiss" aria-controls="tafel" data-sys="swiss" aria-selected="false" tabindex="-1">Zwitsers systeem</button>
+            <button role="tab" id="t-ko" aria-controls="tafel" data-sys="ko" aria-selected="false" tabindex="-1">Knock-out</button>
+            <button role="tab" id="t-maas" aria-controls="tafel" data-sys="maas" aria-selected="false" tabindex="-1">Maastrichter</button>
+          </div>
+          <div class="board" id="tafel" role="tabpanel" aria-labelledby="t-melee">
+            <svg id="brett" viewBox="0 0 640 400" aria-hidden="true"></svg>
+            <div class="say">
+              <p data-sys="melee"><b>Elke ronde nieuwe partners.</b> Iedereen meldt zich apart aan en de teams worden voor elke ronde opnieuw geloot. Elke speler staat voor zichzelf in de ranglijst.</p>
+              <p data-sys="swiss" hidden><b>Gelijk tegen gelijk.</b> Niemand valt af. Na elke ronde treffen teams met een vergelijkbare score elkaar. Bij een gelijke stand beslist Buchholz.</p>
+              <p data-sys="ko" hidden><b>Wie verliest, ligt eruit.</b> Geplaatste teams komen elkaar pas op het einde tegen. Komt het aantal teams niet uit, dan plant PTM eerst een cadrage.</p>
+              <p data-sys="maas" hidden><b>Eerst Zwitsers, dan vier finales.</b> Na de voorrondes verdeelt de ranglijst de teams over A, B, C en D. Elke groep speelt om een eigen winnaar.</p>
+              <output id="phase"></output>
+              <button class="btn dark" id="pause" type="button">Pauzeren</button>
+            </div>
+          </div>
+        </div>
+        <ul class="cards">
+          <li><h3>Iedereen tegen iedereen</h3><p>Elk team speelt tegen elk ander team. Ideaal voor weinig teams.</p><small>Desktop en Online</small></li>
+          <li><h3>Formule X</h3><p>Iedereen speelt evenveel rondes en een puntentotaal beslist. Handig bij weinig tijd.</p><small>Desktop en Online</small></li>
+          <li><h3>Poule A/B</h3><p>Eerst poules, daarna A-toernooi en consolante.</p><small>Desktop</small></li>
+          <li><h3>Cascade-KO</h3><p>Wie verliest, speelt een niveau lager verder. Vanaf 16 teams.</p><small>Desktop</small></li>
+          <li><h3>Competitie</h3><p>Vast speelschema voor club- en regiocompetities.</p><small>Desktop</small></li>
+          <li><h3>Trip-Tête</h3><p>Teams van drie spelen triplette, doublette en tête-à-tête in één ontmoeting.</p><small>Desktop</small></li>
+        </ul>
+        <p class="note">De vier systemen hierboven werken op Desktop en Online. Online aanmelden kan voor alle tien.</p>
+      </section>
+
+      <section class="band need" id="auswahl">
+        <div class="intro"><h2>Wat heb ik nodig?</h2><p>Je kunt klein beginnen en het andere hulpmiddel later toevoegen.</p></div>
+        <div class="picks">
+          <article><h3>Alleen Online</h3><p>Voor het clubtoernooi met een van de zes onlinesystemen.</p><ul><li>Geen installatie</li><li>Inclusief aanmelding en liveweergave</li><li>Heeft op de baan internet nodig</li></ul><a href="https://ptmonline.org/">PTM Online openen</a></article>
+          <article class="best"><h3>Allebei samen</h3><p>Voor toernooien met voorinschrijving, veel teams en publiek.</p><ul><li>Online aanmelden, leiden vanaf de laptop</li><li>Alle tien toernooisystemen</li><li>Rondes en ranglijst live op de telefoon</li></ul><a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/PTM-Online">Zo verbind je ze (in het Duits)</a></article>
+          <article><h3>Alleen Desktop</h3><p>Voor banen zonder netwerk en iedereen die graag met spreadsheets werkt.</p><ul><li>Werkt volledig offline</li><li>Alle tien toernooisystemen</li><li>Heeft LibreOffice en Java nodig</li></ul><a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation">Installatiehandleiding (in het Duits)</a></article>
+        </div>
+      </section>
+
+      <section class="band play" id="spieler">
+        <div class="two">
+          <div><h2>Wil je gewoon spelen?</h2><p class="lead">Zoek een toernooi bij jou in de buurt, meld je aan en volg je partijen op de speeldag op je telefoon. Je hebt er geen download en geen vereniging voor nodig.</p><a class="btn main" href="https://ptmonline.org/">Toernooi zoeken</a></div>
+          <figure class="cell"><img src="../assets/online-suche.webp" width="780" height="1688" loading="lazy" alt="Toernooien zoeken met PTM Online op de telefoon"></figure>
+        </div>
+      </section>
+
+      <section class="band faq" id="fragen">
+        <h2>Veelgestelde vragen</h2>
+        <div>
+          <details open><summary>Wat kost het?</summary><p>Niets. PTM Desktop is gratis en open source, PTM Online is gratis. Er is geen betaalde versie.</p></details>
+          <details><summary>Kan ik online meteen een toernooi aanmaken?</summary><p>Je registreert je gratis en vraagt in je profiel een vertrouwd account aan. Omdat je als toernooileiding contactgegevens van anderen ziet, moet een beheerder het goedkeuren. Houd daarvoor wat tijd aan. Om mee te spelen heb je dit niet nodig.</p></details>
+          <details><summary>Moeten mijn spelers zich registreren?</summary><p>Nee. Voor aanmelding bij een toernooi is geen account nodig. De link naar de liveweergave krijgen ze met de bevestigingsmail.</p></details>
+          <details><summary>Wat gebeurt er als op de baan het internet uitvalt?</summary><p>PTM Desktop werkt offline door: loting, uitslagen en ranglijst draaien op je laptop. Leid je het toernooi alleen met PTM Online, dan heb je voor wijzigingen een verbinding nodig.</p></details>
+          <details><summary>Wat heeft PTM Desktop nodig?</summary><p>LibreOffice 25 of nieuwer, Java 25 of nieuwer en Windows, Linux of macOS 11 of nieuwer. Het installatieprogramma controleert wat ontbreekt en opent de juiste downloadpagina.</p></details>
+          <details><summary>Welke talen zijn er?</summary><p>Allebei zijn er in het Duits, Engels, Frans, Spaans en Nederlands. PTM Online is er ook in het Italiaans. PTM Online opent in het Duits; de taal wijzig je bovenaan de pagina.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band end">
+      <div class="fin"><h2>De baan is vrij.</h2><div class="acts"><a class="btn main" href="https://ptmonline.org/">Gratis online beginnen</a><a class="btn light" href="https://github.com/michaelmassee/Petanque-Turnier-Manager/releases/latest">Desktop downloaden</a></div></div>
+      <nav aria-label="Meer links">
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/wiki">Handleiding Online (in het Duits)</a>
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki">Handleiding Desktop (in het Duits)</a>
+        <a href="https://www.youtube.com/@petanque-turnier-manager2995">YouTube</a>
+        <a href="https://github.com/michaelmassee/Petanque-Turnier-Manager">Broncode Desktop</a>
+        <a href="https://www.paypal.me/michaelmassee1">Steunen via PayPal</a>
+        <a href="https://ptmonline.org/impressum">Colofon</a>
+        <a href="https://ptmonline.org/datenschutz">Privacy</a>
+      </nav>
+      <p>Alle namen en toernooien op deze pagina zijn voorbeelden. De schermafbeeldingen tonen de Duitse versie.</p>
+    </footer>
+    <script src="../app.js"></script>
+  </body>
+</html>

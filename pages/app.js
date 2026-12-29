@@ -41,6 +41,11 @@
   };
   if (!calm) { nochmal.hidden = false; nochmal.addEventListener('click', werfen); setze(0); werfen(); }
 
+  // Sprachwahl: Klick daneben oder Escape schließt die Liste
+  const lang = $('.lang');
+  document.addEventListener('click', (e) => { if (!lang.contains(e.target)) lang.open = false; });
+  lang.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lang.open) { lang.open = false; lang.firstElementChild.focus(); } });
+
   // Turniertag: der Schritt in der Bildmitte steuert Laptop, Handy und Kugel
   const stage = $('.stage'), ball = $('.ball'), schritte = $$('.steps li'); let aktuell = 0;
   const zeige = (n) => {
@@ -58,7 +63,14 @@
 
   // Turniersysteme: jede Szene liefert Positionen für die Kugeln
   const brett = $('#brett'), phase = $('#phase'), pause = $('#pause'), farben = ['#0a5fd1', '#b8452a', '#3f6b35', '#6b3f86'];
-  const L = document.documentElement.lang, W = ({ de: { runde: 'Runde', vor: 'Vorrunde', bahn: 'Bahn', viertel: 'Viertelfinale', halb: 'Halbfinale', finale: 'Finale', sieger: 'Sieger', rang: 'Rangliste', finals: 'Finale A bis D', stop: 'Anhalten', go: 'Weiter', start: 'Auslosung' } })[L];
+  const L = document.documentElement.lang, W = {
+    de: { runde: 'Runde', vor: 'Vorrunde', bahn: 'Bahn', viertel: 'Viertelfinale', halb: 'Halbfinale', finale: 'Finale', sieger: 'Sieger', rang: 'Rangliste', finals: 'Finale A bis D', stop: 'Anhalten', go: 'Weiter', start: 'Auslosung' },
+    en: { runde: 'Round', vor: 'Preliminary round', bahn: 'Lane', viertel: 'Quarter-finals', halb: 'Semi-finals', finale: 'Final', sieger: 'Winner', rang: 'Ranking', finals: 'Finals A to D', stop: 'Pause', go: 'Continue', start: 'Draw' },
+    fr: { runde: 'Tour', vor: 'Tour préliminaire', bahn: 'Terrain', viertel: 'Quarts de finale', halb: 'Demi-finales', finale: 'Finale', sieger: 'Vainqueur', rang: 'Classement', finals: 'Finales A à D', stop: 'Pause', go: 'Continuer', start: 'Tirage' },
+    es: { runde: 'Ronda', vor: 'Ronda preliminar', bahn: 'Pista', viertel: 'Cuartos de final', halb: 'Semifinales', finale: 'Final', sieger: 'Ganador', rang: 'Clasificación', finals: 'Finales A a D', stop: 'Pausar', go: 'Continuar', start: 'Sorteo' },
+    it: { runde: 'Turno', vor: 'Turno preliminare', bahn: 'Campo', viertel: 'Quarti di finale', halb: 'Semifinali', finale: 'Finale', sieger: 'Vincitore', rang: 'Classifica', finals: 'Finali A–D', stop: 'Pausa', go: 'Continua', start: 'Sorteggio' },
+    nl: { runde: 'Ronde', vor: 'Voorronde', bahn: 'Baan', viertel: 'Kwartfinales', halb: 'Halve finales', finale: 'Finale', sieger: 'Winnaar', rang: 'Ranglijst', finals: 'Finales A t/m D', stop: 'Pauzeren', go: 'Verder', start: 'Loting' },
+  }[L];
   const rect = (x, y, w, h, f = '#dcb983') => el('rect', { x, y, width: w, height: h, rx: 10, fill: f }, brett);
   const text = (x, y, s, a = 'middle') => { const t = el('text', { x, y, class: 'lab', 'text-anchor': a }, brett); t.textContent = s; };
   const linie = (d) => el('path', { d, fill: 'none', stroke: '#8d6a45', 'stroke-width': 3 }, brett);
